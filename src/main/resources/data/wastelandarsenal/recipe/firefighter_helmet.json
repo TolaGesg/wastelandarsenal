@@ -1,0 +1,22 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "pattern": [
+    "PRP",
+    "L L"
+  ],
+  "key": {
+    "P": {
+      "item": "create:iron_sheet"
+    },
+    "R": {
+      "item": "minecraft:red_dye"
+    },
+    "L": {
+      "item": "minecraft:leather"
+    }
+  },
+  "result": {
+    "id": "wastelandarsenal:firefighter_helmet",
+    "count": 1
+  }
+}

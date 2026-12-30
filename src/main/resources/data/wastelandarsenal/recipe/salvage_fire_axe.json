@@ -1,0 +1,12 @@
+{
+  "type": "minecraft:crafting_shapeless",
+  "ingredients": [
+    {
+      "item": "wastelandarsenal:fire_axe"
+    }
+  ],
+  "result": {
+    "id": "minecraft:iron_nugget",
+    "count": 14
+  }
+}

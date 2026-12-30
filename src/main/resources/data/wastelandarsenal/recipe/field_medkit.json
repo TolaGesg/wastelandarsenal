@@ -1,0 +1,29 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "pattern": [
+    "PIP",
+    "RBR",
+    "LLL"
+  ],
+  "key": {
+    "P": {
+      "item": "create:iron_sheet"
+    },
+    "I": {
+      "item": "minecraft:iron_ingot"
+    },
+    "R": {
+      "item": "wastelandarsenal:sterile_bandage"
+    },
+    "B": {
+      "item": "wastelandarsenal:antibiotic_capsules"
+    },
+    "L": {
+      "item": "minecraft:leather"
+    }
+  },
+  "result": {
+    "id": "wastelandarsenal:field_medkit",
+    "count": 1
+  }
+}

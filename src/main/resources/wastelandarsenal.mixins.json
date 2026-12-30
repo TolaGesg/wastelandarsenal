@@ -1,0 +1,19 @@
+{
+  "required": true,
+  "minVersion": "0.8",
+  "package": "com.wastelandarsenal.mixin",
+  "compatibilityLevel": "JAVA_21",
+  "mixins": [
+    "SentryTargetingMixin",
+    "TaczShootAttackMixin",
+    "BulletRayTracerMixin",
+    "LostCitiesSpawnMixin"
+  ],
+  "client": [
+    "client.CreativeModeTabMixin",
+    "client.CreativeModeInventoryScreenMixin"
+  ],
+  "injectors": {
+    "defaultRequire": 0
+  }
+}

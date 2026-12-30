@@ -1,0 +1,20 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "pattern": [
+    "MMM",
+    "MVM",
+    "   "
+  ],
+  "key": {
+    "M": {
+      "item": "minecraft:netherite_ingot"
+    },
+    "V": {
+      "item": "minecraft:tinted_glass"
+    }
+  },
+  "result": {
+    "id": "wastelandarsenal:juggernaut_helmet",
+    "count": 1
+  }
+}

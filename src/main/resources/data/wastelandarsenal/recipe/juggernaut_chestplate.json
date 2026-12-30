@@ -1,0 +1,20 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "pattern": [
+    "M M",
+    "MSM",
+    "MMM"
+  ],
+  "key": {
+    "M": {
+      "item": "minecraft:netherite_ingot"
+    },
+    "S": {
+      "item": "minecraft:iron_block"
+    }
+  },
+  "result": {
+    "id": "wastelandarsenal:juggernaut_chestplate",
+    "count": 1
+  }
+}

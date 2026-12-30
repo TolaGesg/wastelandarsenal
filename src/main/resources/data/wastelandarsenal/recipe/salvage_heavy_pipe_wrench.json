@@ -1,0 +1,12 @@
+{
+  "type": "minecraft:crafting_shapeless",
+  "ingredients": [
+    {
+      "item": "wastelandarsenal:heavy_pipe_wrench"
+    }
+  ],
+  "result": {
+    "id": "create:andesite_alloy",
+    "count": 2
+  }
+}

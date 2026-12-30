@@ -1,0 +1,12 @@
+{
+  "type": "minecraft:crafting_shapeless",
+  "ingredients": [
+    {
+      "item": "wastelandarsenal:andesite_work_chestplate"
+    }
+  ],
+  "result": {
+    "id": "create:andesite_alloy",
+    "count": 3
+  }
+}

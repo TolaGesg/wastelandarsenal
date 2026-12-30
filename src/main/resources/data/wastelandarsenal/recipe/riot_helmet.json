@@ -1,0 +1,20 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "pattern": [
+    "MMM",
+    "MVM",
+    "   "
+  ],
+  "key": {
+    "M": {
+      "item": "minecraft:diamond"
+    },
+    "V": {
+      "item": "minecraft:tinted_glass"
+    }
+  },
+  "result": {
+    "id": "wastelandarsenal:riot_helmet",
+    "count": 1
+  }
+}

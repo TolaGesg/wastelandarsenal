@@ -1,0 +1,26 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "pattern": [
+    "P P",
+    "LYL",
+    "CLC"
+  ],
+  "key": {
+    "P": {
+      "item": "create:iron_sheet"
+    },
+    "L": {
+      "item": "minecraft:leather"
+    },
+    "Y": {
+      "item": "minecraft:yellow_dye"
+    },
+    "C": {
+      "item": "minecraft:coal"
+    }
+  },
+  "result": {
+    "id": "wastelandarsenal:firefighter_chestplate",
+    "count": 1
+  }
+}

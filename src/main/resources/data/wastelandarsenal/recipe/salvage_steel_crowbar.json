@@ -1,0 +1,12 @@
+{
+  "type": "minecraft:crafting_shapeless",
+  "ingredients": [
+    {
+      "item": "wastelandarsenal:steel_crowbar"
+    }
+  ],
+  "result": {
+    "id": "minecraft:iron_nugget",
+    "count": 12
+  }
+}

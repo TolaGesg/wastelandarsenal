@@ -1,0 +1,20 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "pattern": [
+    "MMM",
+    "MVM",
+    "   "
+  ],
+  "key": {
+    "M": {
+      "item": "minecraft:copper_ingot"
+    },
+    "V": {
+      "item": "minecraft:tinted_glass"
+    }
+  },
+  "result": {
+    "id": "wastelandarsenal:hazmat_helmet",
+    "count": 1
+  }
+}

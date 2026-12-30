@@ -1,0 +1,14 @@
+# Gradle & Java Mod 标准忽略规则
+.gradle/
+build/
+run/
+out/
+libs/
+*.jar
+*.class
+*.log
+.idea/
+*.iml
+.vscode/
+.DS_Store
+Thumbs.db
